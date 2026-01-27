@@ -31,17 +31,17 @@ class Copy extends Component {
     }
 
     render() {
-        const { total } = this.state;
+        // const { total } = this.state;
 
         return (
             <div className="copy-component">
                 {/* This component generates an array in the background */}
-                {/* Array length: {total.length} items */}
+                {/* Array length: {this.state.total.length} items */}
                 {/* Uncomment below to display the array */}
                 {/* 
                 <div className="array-display">
-                    <h3>Generated Array ({total.length} items):</h3>
-                    <p>{total.join(', ')}</p>
+                    <h3>Generated Array ({this.state.total.length} items):</h3>
+                    <p>{this.state.total.join(', ')}</p>
                 </div>
                 */}
             </div>

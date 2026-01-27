@@ -151,9 +151,10 @@ React Features Demo is a learning-focused application that demonstrates advanced
 
 ### Known Issues
 - Console warnings for missing keys in lists
-- Unused constructor in Modal component
 - Search functionality in navigation is non-functional
 - Some Bootstrap classes may not be properly imported
+- **Node.js Compatibility**: Requires `NODE_OPTIONS=--openssl-legacy-provider` for Node.js v17+ due to outdated react-scripts version
+- Build process may fail on newer Node.js versions without the legacy OpenSSL provider flag
 
 ### Technical Debt
 - Inconsistent naming conventions (camelCase vs kebab-case)
