@@ -10,7 +10,8 @@
   --accent-color: #ffc107;
   /* Amber */
   --light-grey: #f8f9fa;
-  --dark-grey: #343a40;
+  --dark-grey: #f8f9fa;
+  /* Changed to light grey */
   --white: #ffffff;
   --muted: #6c757d;
 }
@@ -30,9 +31,13 @@
   padding: 0 15px;
 }
 
+.nav-link {
+  background: #e0a800 !important;
+}
+
 /* Navigation Enhancements */
 .nav-link.active {
-  background: var(--primary-color) !important;
+  background: #ffc107 !important;
   color: white !important;
   border-radius: 6px;
   font-weight: 500;
@@ -255,15 +260,15 @@ h3,
 h4,
 h5,
 h6 {
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .font-weight-bold {
-  font-weight: 600 !important;
+  font-weight: 500 !important;
 }
 
 .card-title {
-  font-weight: 600;
+  font-weight: 500;
   margin-bottom: 0.5rem;
 }
 

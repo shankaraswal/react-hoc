@@ -17,6 +17,8 @@ import {
 // UI Components
 import Header from "./components/Header";
 import Nav from "./components/Nav";
+import About from "./components/About";
+import Footer from "./components/Footer";
 import Copy from "./components/Copy";
 
 /**
@@ -50,6 +52,13 @@ function App() {
               exact
             />
 
+            {/* About page route */}
+            <Route
+              path="/about"
+              component={About}
+              exact
+            />
+
             {/* Default redirect to Parent */}
             <Route exact path="/">
               <Redirect to="/parent" />
@@ -67,6 +76,8 @@ function App() {
           {/* Utility component */}
           <Copy />
         </main>
+
+        <Footer />
       </Router>
     </div>
   );
