@@ -1,34 +1,51 @@
-import React, { Component } from 'react'
+import React, { Component } from 'react';
 
+/**
+ * Copy component - Utility component for array generation
+ * Demonstrates array creation and manipulation in React
+ */
 class Copy extends Component {
-    constructor(props){
+    constructor(props) {
         super(props);
-        this.state={
-            total:[]
-        }
+        this.state = {
+            total: []
+        };
     }
 
-    createArray=()=>{
-        const total=[];
-        let start=100, end=200, inc=5;
-        for(var i=start;i<end;i+=inc){
-            total.push(i)
+    /**
+     * Creates an array of numbers within a specified range
+     * @param {number} start - Starting number (default: 100)
+     * @param {number} end - Ending number (default: 200)
+     * @param {number} increment - Increment value (default: 5)
+     */
+    createArray = (start = 100, end = 200, increment = 5) => {
+        const total = [];
+        for (let i = start; i < end; i += increment) {
+            total.push(i);
         }
-       this.setState({
-           total
-       })
+        this.setState({ total });
     }
-    componentDidMount(){
+
+    componentDidMount() {
         this.createArray();
     }
+
     render() {
-        console.log(this.state.total)
+        const { total } = this.state;
+
         return (
-            <div>
-               
-                
+            <div className="copy-component">
+                {/* This component generates an array in the background */}
+                {/* Array length: {total.length} items */}
+                {/* Uncomment below to display the array */}
+                {/* 
+                <div className="array-display">
+                    <h3>Generated Array ({total.length} items):</h3>
+                    <p>{total.join(', ')}</p>
+                </div>
+                */}
             </div>
-        )
+        );
     }
 }
 

@@ -1,36 +1,50 @@
 import React, { Component } from "react";
 import Family from "../HocComponent";
 
-const mydetail = {
+// Member details for Kuku (Infant)
+const memberDetails = {
   type: "infant",
   myage: "2months",
   rashi: "vrishik"
 };
-class KukuHoc extends Component {
-  constructor(props) {
-    super(props);
-  }
 
+/**
+ * Kuku family member component - represents an infant
+ * Enhanced by the Family HOC with age management and modal functionality
+ */
+class KukuHoc extends Component {
   render() {
-    const xx = { ...this.props.mydetail };
+    const { mydetail, age, incrementAge } = this.props;
+    const details = { ...mydetail };
+
     return (
-      <div>
-        <section class="jumbotron text-center">
-          <div class="container">
-            <h1 class="jumbotron-heading">Album example</h1>
-            <h2>my name is Kuku and my age is {this.props.age} </h2>
-            <button onClick={this.props.double} className="btn btn-primary my-2">
-              Fire Kuku: {this.props.age}
+      <div className="family-member">
+        <section className="jumbotron text-center">
+          <div className="container">
+            <h1 className="jumbotron-heading">Album Example</h1>
+            <h2>My name is Kuku and my age is {age}</h2>
+
+            <button
+              onClick={incrementAge}
+              className="btn btn-primary my-2"
+              type="button"
+              aria-label={`Increment Kuku's age, currently ${age}`}
+            >
+              Fire Kuku: {age}
             </button>
-                <p>{xx.type}</p>
-                <p>{xx.myage}</p>
-                <p>{xx.rashi}</p>
-            <p class="lead text-muted">
+
+            {/* Member details */}
+            <div className="member-details">
+              <p><strong>Type:</strong> {details.type}</p>
+              <p><strong>Age:</strong> {details.myage}</p>
+              <p><strong>Rashi:</strong> {details.rashi}</p>
+            </div>
+
+            <p className="lead text-muted">
               Something short and leading about the collection below—its
               contents, the creator, etc. Make it short and sweet, but not too
               short so folks don't simply skip over it entirely.
             </p>
-            
           </div>
         </section>
       </div>
@@ -38,4 +52,7 @@ class KukuHoc extends Component {
   }
 }
 
-export default Family(KukuHoc, mydetail);
+// Set display name for debugging
+KukuHoc.displayName = 'KukuHoc';
+
+export default Family(KukuHoc, memberDetails);

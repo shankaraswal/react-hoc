@@ -1,25 +1,46 @@
 import React, { Component } from 'react';
-import  Family  from '../HocComponent'
+import Family from '../HocComponent';
 
-const mydetail={
-    type:'adult',
-    myage:'38years',
-    rashi:'kumbh'
-} 
+// Member details for Shankar (Adult)
+const memberDetails = {
+    type: 'adult',
+    myage: '38years',
+    rashi: 'kumbh'
+};
+
+/**
+ * Shankar family member component - represents an adult
+ * Enhanced by the Family HOC with age management and modal functionality
+ */
 class ShankarHoc extends Component {
     render() {
-        const xx ={...this.props.mydetail}
-        return (<div>
-            <h2>my name is Shankar and my age is {this.props.age}  </h2>
-                <button 
-                    onClick={this.props.double}>
-                    Fire Shankar: {this.props.age}
+        const { mydetail, age, incrementAge } = this.props;
+        const details = { ...mydetail };
+
+        return (
+            <div className="family-member">
+                <h2>My name is Shankar and my age is {age}</h2>
+                <button
+                    onClick={incrementAge}
+                    className="btn btn-primary"
+                    type="button"
+                    aria-label={`Increment Shankar's age, currently ${age}`}
+                >
+                    Fire Shankar: {age}
                 </button>
-                    <p>{xx.type}</p>
-                    <p>{xx.myage}</p>
-                    <p>{xx.rashi}</p>
-        </div>);
+
+                {/* Member details */}
+                <div className="member-details">
+                    <p><strong>Type:</strong> {details.type}</p>
+                    <p><strong>Age:</strong> {details.myage}</p>
+                    <p><strong>Rashi:</strong> {details.rashi}</p>
+                </div>
+            </div>
+        );
     }
 }
 
-export default Family(ShankarHoc, mydetail)
+// Set display name for debugging
+ShankarHoc.displayName = 'ShankarHoc';
+
+export default Family(ShankarHoc, memberDetails);

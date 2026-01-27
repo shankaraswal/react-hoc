@@ -1,29 +1,46 @@
 import React, { Component } from 'react';
-import  Family  from '../HocComponent'
+import Family from '../HocComponent';
 
-const  mydetail={
-    type:'kid',
-    myage:'6years',
-    rashi:'mashe'
-}
+// Member details for Nikku (Kid)
+const memberDetails = {
+    type: 'kid',
+    myage: '6years',
+    rashi: 'mashe'
+};
 
+/**
+ * Nikku family member component - represents a kid
+ * Enhanced by the Family HOC with age management and modal functionality
+ */
 class NikkuHoc extends Component {
-   
     render() {
-        const xx ={...this.props.mydetail}
+        const { mydetail, age, incrementAge } = this.props;
+        const details = { ...mydetail };
+
         return (
-            <div>
-                <h2>my name is Nikku and my age is {this.props.age}  </h2>
-                <button 
-                    onClick={this.props.double}>
-                    Fire Nikku: {this.props.age}
+            <div className="family-member">
+                <h2>My name is Nikku and my age is {age}</h2>
+                <button
+                    onClick={incrementAge}
+                    className="btn btn-primary"
+                    type="button"
+                    aria-label={`Increment Nikku's age, currently ${age}`}
+                >
+                    Fire Nikku: {age}
                 </button>
-                    <p>{xx.type}</p>
-                    <p>{xx.myage}</p>
-                    <p>{xx.rashi}</p>
+
+                {/* Member details */}
+                <div className="member-details">
+                    <p><strong>Type:</strong> {details.type}</p>
+                    <p><strong>Age:</strong> {details.myage}</p>
+                    <p><strong>Rashi:</strong> {details.rashi}</p>
+                </div>
             </div>
         );
     }
 }
 
-export default Family(NikkuHoc, mydetail)
+// Set display name for debugging
+NikkuHoc.displayName = 'NikkuHoc';
+
+export default Family(NikkuHoc, memberDetails);
