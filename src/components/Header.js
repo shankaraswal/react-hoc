@@ -12,42 +12,62 @@ export class Header extends Component {
           <div className="container">
             <div className="row">
               <div className="col-sm-8 col-md-7 py-4">
-                <h4 className="text-white">About</h4>
+                <h4 className="text-white">
+                  <i className="fas fa-info-circle mr-2"></i>
+                  About React Features Demo
+                </h4>
                 <p className="text-muted">
-                  React Features Demo showcases Higher-Order Component patterns
-                  and modal functionality. This application demonstrates advanced
-                  React concepts through a family member management interface
-                  with shared functionality and individual characteristics.
+                  This application showcases Higher-Order Component patterns
+                  and modal functionality. Explore advanced React concepts through
+                  our family member management interface with shared functionality
+                  and individual characteristics. Each component demonstrates the
+                  power of HOC patterns in modern React development.
                 </p>
               </div>
               <div className="col-sm-4 offset-md-1 py-4">
-                <h4 className="text-white">Contact</h4>
+                <h4 className="text-white">
+                  <i className="fas fa-link mr-2"></i>
+                  Quick Links
+                </h4>
                 <ul className="list-unstyled">
-                  <li>
+                  <li className="mb-2">
                     <a
                       href="#twitter"
-                      className="text-white"
+                      className="text-white d-flex align-items-center"
                       aria-label="Follow on Twitter"
                     >
+                      <i className="fab fa-twitter mr-2"></i>
                       Follow on Twitter
                     </a>
                   </li>
-                  <li>
+                  <li className="mb-2">
                     <a
                       href="#facebook"
-                      className="text-white"
+                      className="text-white d-flex align-items-center"
                       aria-label="Like on Facebook"
                     >
+                      <i className="fab fa-facebook mr-2"></i>
                       Like on Facebook
+                    </a>
+                  </li>
+                  <li className="mb-2">
+                    <a
+                      href="mailto:contact@example.com"
+                      className="text-white d-flex align-items-center"
+                      aria-label="Send email"
+                    >
+                      <i className="fas fa-envelope mr-2"></i>
+                      Email Us
                     </a>
                   </li>
                   <li>
                     <a
-                      href="mailto:contact@example.com"
-                      className="text-white"
-                      aria-label="Send email"
+                      href="#github"
+                      className="text-white d-flex align-items-center"
+                      aria-label="View on GitHub"
                     >
-                      Email me
+                      <i className="fab fa-github mr-2"></i>
+                      View Source
                     </a>
                   </li>
                 </ul>
@@ -56,34 +76,25 @@ export class Header extends Component {
           </div>
         </div>
 
-        <div className="navbar navbar-dark bg-dark box-shadow">
+        <div className="navbar navbar-dark bg-primary shadow">
           <div className="container d-flex justify-content-between">
             <a
               href="#home"
               className="navbar-brand d-flex align-items-center"
               aria-label="React Features Demo Home"
             >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="mr-2"
-                aria-hidden="true"
-              >
-                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
-                <circle cx="12" cy="13" r="4"></circle>
-              </svg>
-              <strong>React Features</strong>
+              <div className="brand-icon mr-3">
+                <i className="fab fa-react fa-2x text-info"></i>
+              </div>
+              <div>
+                <strong className="h4 mb-0">React Features</strong>
+                <br />
+                <small className="text-light">HOC Demo</small>
+              </div>
             </a>
 
             <button
-              className="navbar-toggler"
+              className="navbar-toggler border-0"
               type="button"
               data-toggle="collapse"
               data-target="#navbarHeader"

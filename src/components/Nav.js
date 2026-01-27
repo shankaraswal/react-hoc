@@ -31,67 +31,88 @@ export default class Nav extends Component {
 
   render() {
     return (
-      <nav className="navbar navbar-expand-lg navbar-light bg-light">
-        <div className="collapse navbar-collapse" id="navbarNav">
-          <ul className="navbar-nav">
-            <li className="nav-item">
-              <NavLink
-                to="/parent"
-                className="nav-link"
-                activeClassName="active"
-                aria-label="Navigate to Parent's page"
-              >
-                Parent (Adult)
-              </NavLink>
-            </li>
-            <li className="nav-item">
-              <NavLink
-                to="/childa"
-                className="nav-link"
-                activeClassName="active"
-                aria-label="Navigate to ChildA's page"
-              >
-                ChildA (Infant)
-              </NavLink>
-            </li>
-            <li className="nav-item">
-              <NavLink
-                to="/childb"
-                className="nav-link"
-                activeClassName="active"
-                aria-label="Navigate to ChildB's page"
-              >
-                ChildB (Kid)
-              </NavLink>
-            </li>
-          </ul>
-        </div>
+      <nav className="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div className="container">
+          <div className="collapse navbar-collapse" id="navbarNav">
+            <ul className="navbar-nav mr-auto">
+              <li className="nav-item">
+                <NavLink
+                  to="/parent"
+                  className="nav-link font-weight-bold"
+                  activeClassName="active"
+                  aria-label="Navigate to Parent's page"
+                >
+                  <i className="fas fa-user-tie mr-2 text-primary"></i>
+                  Parent
+                  <small className="d-block text-muted">Adult</small>
+                </NavLink>
+              </li>
+              <li className="nav-item">
+                <NavLink
+                  to="/childa"
+                  className="nav-link font-weight-bold"
+                  activeClassName="active"
+                  aria-label="Navigate to ChildA's page"
+                >
+                  <i className="fas fa-baby mr-2 text-info"></i>
+                  ChildA
+                  <small className="d-block text-muted">Infant</small>
+                </NavLink>
+              </li>
+              <li className="nav-item">
+                <NavLink
+                  to="/childb"
+                  className="nav-link font-weight-bold"
+                  activeClassName="active"
+                  aria-label="Navigate to ChildB's page"
+                >
+                  <i className="fas fa-child mr-2 text-success"></i>
+                  ChildB
+                  <small className="d-block text-muted">Kid</small>
+                </NavLink>
+              </li>
+            </ul>
 
-        <form
-          className="form-inline my-2 my-lg-0"
-          onSubmit={this.handleSearchSubmit}
-        >
-          <label htmlFor="search-input" className="sr-only">
-            Search family members
-          </label>
-          <input
-            id="search-input"
-            className="form-control mr-sm-2"
-            type="search"
-            placeholder="Search family members"
-            aria-label="Search family members"
-            value={this.state.searchTerm}
-            onChange={this.handleSearchChange}
-          />
+            <div className="navbar-text mr-3">
+              <small className="text-muted">
+                <i className="fas fa-users mr-1"></i>
+                Family Members: 3
+              </small>
+            </div>
+          </div>
 
-          <button
-            className="btn btn-outline-success my-2 my-sm-0"
-            type="submit"
-            aria-label="Submit search"
+          <form
+            className="form-inline my-2 my-lg-0"
+            onSubmit={this.handleSearchSubmit}
           >
-            Search
-          </button>
-        </form>
+            <div className="input-group">
+              <div className="input-group-prepend">
+                <span className="input-group-text bg-white border-right-0">
+                  <i className="fas fa-search text-muted"></i>
+                </span>
+              </div>
+              <input
+                id="search-input"
+                className="form-control border-left-0"
+                type="search"
+                placeholder="Search members..."
+                aria-label="Search family members"
+                value={this.state.searchTerm}
+                onChange={this.handleSearchChange}
+                style={{ borderLeft: 'none' }}
+              />
+              <div className="input-group-append">
+                <button
+                  className="btn btn-outline-primary"
+                  type="submit"
+                  aria-label="Submit search"
+                >
+                  <i className="fas fa-search"></i>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
       </nav>
     );
   }
