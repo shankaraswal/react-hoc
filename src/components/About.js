@@ -8,11 +8,11 @@ export class About extends Component {
     render() {
         return (
             <div className="about-page">
-                <div className="container mt-4">
-                    <div className="row justify-content-center">
-                        <div className="col-md-10">
+                <div className=" py-4">
+                    <div className="justify-content-center "  >
+                        <div className="">
                             <div className="card">
-                                <div className="card-header text-center">
+                                <div className="card-header text-left">
                                     <h1 className="card-title mb-1">
                                         <i className="fas fa-info-circle mr-2"></i>
                                         About React Features Demo
@@ -21,7 +21,7 @@ export class About extends Component {
                                 </div>
                                 <div className="card-body">
                                     <div className="row">
-                                        <div className="col-md-8">
+                                        <div className="col-md-8 text-left">
                                             <h2 className="text-primary mb-4">Project Overview</h2>
                                             <p className="lead">
                                                 This application showcases Higher-Order Component patterns
@@ -114,7 +114,7 @@ export class About extends Component {
                                         </div>
                                     </div>
 
-                                    <div className="mt-5">
+                                    <div className="mt-5 text-left">
                                         <h3 className="text-primary mb-3">HOC Pattern Demonstration</h3>
                                         <p>
                                             Each family member component demonstrates the power of HOC patterns in modern React development.
