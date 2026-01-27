@@ -15,8 +15,9 @@ class Modal extends Component {
         <div
           className="modal-wrapper"
           style={{
-            transform: show ? "translateY(0vh)" : "translateY(-100vh)",
-            opacity: show ? "1" : "0"
+            visibility: show ? "visible" : "hidden",
+            opacity: show ? "1" : "0",
+            transform: show ? "translate(-50%, -50%) scale(1)" : "translate(-50%, -50%) scale(0.8)"
           }}
           role="dialog"
           aria-modal="true"

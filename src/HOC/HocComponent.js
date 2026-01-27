@@ -36,6 +36,8 @@ const Family = (Member, memberDetails) => {
             this.setState({
                 isShowing: true
             });
+            // Prevent body scroll
+            document.body.classList.add('modal-open');
         }
 
         /**
@@ -45,6 +47,16 @@ const Family = (Member, memberDetails) => {
             this.setState({
                 isShowing: false
             });
+            // Restore body scroll
+            document.body.classList.remove('modal-open');
+        }
+
+        /**
+         * Cleanup when component unmounts
+         */
+        componentWillUnmount() {
+            // Ensure body scroll is restored
+            document.body.classList.remove('modal-open');
         }
 
 
@@ -75,10 +87,7 @@ const Family = (Member, memberDetails) => {
                     />
 
                     {/* Main content area */}
-                    <div className="copyArea">
-                        <h1>HOC Example - Family Member Management</h1>
-                        <hr />
-
+                    <div className="">
                         {/* Wrapped component with enhanced props */}
                         <Member
                             mydetail={this.state.mydetail}
@@ -94,7 +103,8 @@ const Family = (Member, memberDetails) => {
                             type="button"
                             aria-label="Open modal for detailed view"
                         >
-                            Open Modal
+                            <i className="fas fa-expand-alt mr-2"></i>
+                            View Details
                         </button>
                     </div>
                 </>

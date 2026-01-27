@@ -43,8 +43,8 @@ export default class Nav extends Component {
                   aria-label="Navigate to Parent's page"
                 >
                   <i className="fas fa-user-tie mr-2 text-primary"></i>
-                  <span className="text-dark">Parent</span>
-                  <small className="d-block text-muted">Adult</small>
+                  <span>Parent</span>
+                  <small className="d-block">Adult</small>
                 </NavLink>
               </li>
               <li className="nav-item">
@@ -55,8 +55,8 @@ export default class Nav extends Component {
                   aria-label="Navigate to ChildA's page"
                 >
                   <i className="fas fa-baby mr-2 text-primary"></i>
-                  <span className="text-dark">ChildA</span>
-                  <small className="d-block text-muted">Infant</small>
+                  <span>ChildA</span>
+                  <small className="d-block">Infant</small>
                 </NavLink>
               </li>
               <li className="nav-item">
@@ -67,26 +67,26 @@ export default class Nav extends Component {
                   aria-label="Navigate to ChildB's page"
                 >
                   <i className="fas fa-child mr-2 text-success"></i>
-                  <span className="text-dark">ChildB</span>
-                  <small className="d-block text-muted">Kid</small>
+                  <span>ChildB</span>
+                  <small className="d-block">Kid</small>
                 </NavLink>
               </li>
               <li className="nav-item">
                 <NavLink
-                  to="/about"
+                  to="/dev-status"
                   className="nav-link"
                   activeClassName="active"
-                  aria-label="Navigate to About page"
+                  aria-label="Navigate to Dev Status page"
                 >
-                  <i className="fas fa-info-circle mr-2 text-primary"></i>
-                  <span className="text-dark">About</span>
-                  <small className="d-block text-muted">Info</small>
+                  <i className="fas fa-code-branch mr-2 text-primary"></i>
+                  <span>Dev Status</span>
+                  <small className="d-block">Progress</small>
                 </NavLink>
               </li>
             </ul>
 
             <div className="navbar-text mr-3">
-              <small className="text-muted">
+              <small>
                 <i className="fas fa-users mr-1"></i>
                 Family Members: 3
               </small>
@@ -100,7 +100,7 @@ export default class Nav extends Component {
             <div className="input-group">
               <div className="input-group-prepend">
                 <span className="input-group-text bg-white border-right-0">
-                  <i className="fas fa-search text-muted"></i>
+                  <i className="fas fa-search"></i>
                 </span>
               </div>
               <input

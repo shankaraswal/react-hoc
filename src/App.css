@@ -209,23 +209,113 @@ body {
 
 /* Text Color Fixes */
 .text-muted {
-  color: var(--muted) !important;
+  color: #000000 !important;
 }
 
 .text-dark {
-  color: var(--dark-grey) !important;
+  color: #000000 !important;
 }
 
 .text-primary {
-  color: var(--primary-color) !important;
+  color: #000000 !important;
 }
 
 .text-success {
-  color: var(--accent-color) !important;
+  color: #000000 !important;
 }
 
 .text-info {
+  color: #000000 !important;
+}
+
+/* Default text color for all elements */
+body,
+p,
+span,
+div,
+li,
+td,
+th,
+label,
+small {
+  color: #000000 !important;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #000000 !important;
+}
+
+/* Lead text */
+.lead {
+  color: #000000 !important;
+}
+
+/* List items */
+ul li,
+ol li {
+  color: #000000 !important;
+}
+
+/* Card text */
+.card-body,
+.card-text {
+  color: #000000 !important;
+}
+
+/* Navigation links - keep original colors */
+.nav-link {
+  color: var(--secondary-color) !important;
+}
+
+.nav-link:hover {
   color: var(--primary-color) !important;
+}
+
+.nav-link.active {
+  color: white !important;
+}
+
+/* Ensure good contrast on dark backgrounds */
+.bg-dark,
+.bg-dark *,
+.bg-primary,
+.bg-primary *,
+.bg-success,
+.bg-success *,
+.navbar-dark,
+.navbar-dark *,
+.card-header,
+.card-header * {
+  color: #ffffff !important;
+}
+
+.bg-dark .text-muted,
+.bg-primary .text-muted,
+.bg-success .text-muted,
+.navbar-dark .text-muted {
+  color: #f8f9fa !important;
+}
+
+.bg-dark .text-light,
+.bg-primary .text-light,
+.bg-success .text-light,
+.navbar-dark .text-light {
+  color: #f8f9fa !important;
+}
+
+/* Footer links */
+footer a {
+  color: #f8f9fa !important;
+}
+
+footer a:hover {
+  color: #ffffff !important;
 }
 
 /* Custom Background Colors */

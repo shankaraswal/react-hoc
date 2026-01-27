@@ -8,11 +8,14 @@
     width: 80%;
     max-width: 800px;
     border-radius: 8px;
-    position: absolute;
+    position: fixed;
     left: 50%;
     top: 50%;
     transform: translate(-50%, -50%);
     overflow: hidden;
+    z-index: 1050;
+    max-height: 90vh;
+    overflow-y: auto;
 }
 
 /* Modal Content */
@@ -112,27 +115,41 @@
     width: 100vw;
     top: 0;
     left: 0;
-    z-index: 999;
+    z-index: 1040;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Prevent body scroll when modal is open */
+body.modal-open {
+    overflow: hidden;
 }
 
 /* Open Modal Button */
 .open-modal-btn {
-    margin: 20px 0;
+    margin: 20px auto;
     padding: 12px 30px;
     border-radius: 6px;
     font-weight: 500;
     transition: all 0.2s ease;
     border: 1px solid transparent;
+    background: var(--accent-color, #ffc107);
+    color: var(--dark-grey, #343a40);
+    display: block;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .open-modal-btn:hover {
     transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    background: #e0a800;
 }
 
 /* Copy Area Styles */
 .copyArea {
     margin-top: 3rem;
-    padding: 2rem;
     background: var(--primary-color, #6c757d);
     border-radius: 8px;
     color: white;
@@ -166,6 +183,10 @@
     .modal-wrapper {
         width: 95%;
         margin: 20px auto;
+        max-height: 95vh;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
     }
 
     .modal-body {
@@ -182,6 +203,11 @@
     .modal-avatar {
         width: 60px;
         height: 60px;
+    }
+
+    .open-modal-btn {
+        width: 100%;
+        margin: 20px 0;
     }
 }
 

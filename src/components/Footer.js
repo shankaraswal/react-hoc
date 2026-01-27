@@ -11,7 +11,7 @@ export class Footer extends Component {
             <footer className="bg-dark text-light mt-5">
                 <div className="container py-4">
                     <div className="row">
-                        <div className="col-md-4">
+                        <div className="col-md-8 text-left">
                             <h5 className="text-white mb-3">
                                 <i className="fab fa-react mr-2"></i>
                                 React Features Demo
@@ -22,7 +22,7 @@ export class Footer extends Component {
                             </p>
                         </div>
 
-                        <div className="col-md-4">
+                        <div className="col-md-2 text-left">
                             <h5 className="text-white mb-3">
                                 <i className="fas fa-link mr-2"></i>
                                 Quick Links
@@ -60,18 +60,18 @@ export class Footer extends Component {
                                 </li>
                                 <li>
                                     <NavLink
-                                        to="/about"
+                                        to="/dev-status"
                                         className="text-light d-flex align-items-center"
-                                        aria-label="Go to About page"
+                                        aria-label="Go to Dev Status page"
                                     >
-                                        <i className="fas fa-info-circle mr-2"></i>
-                                        About
+                                        <i className="fas fa-code-branch mr-2"></i>
+                                        Dev Status
                                     </NavLink>
                                 </li>
                             </ul>
                         </div>
 
-                        <div className="col-md-4">
+                        <div className="col-md-2 text-left">
                             <h5 className="text-white mb-3">
                                 <i className="fas fa-code mr-2"></i>
                                 Resources
@@ -132,7 +132,7 @@ export class Footer extends Component {
                     <hr className="my-4 bg-light" />
 
                     <div className="row align-items-center">
-                        <div className="col-md-6">
+                        <div className="col-md-6 text-left">
                             <p className="mb-0 text-light">
                                 <i className="fas fa-copyright mr-1"></i>
                                 2026 React Features Demo. Built with React & Bootstrap.

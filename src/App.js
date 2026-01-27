@@ -17,7 +17,7 @@ import {
 // UI Components
 import Header from "./components/Header";
 import Nav from "./components/Nav";
-import About from "./components/About";
+import DevStatus from "./components/DevStatus";
 import Footer from "./components/Footer";
 import Copy from "./components/Copy";
 
@@ -52,10 +52,10 @@ function App() {
               exact
             />
 
-            {/* About page route */}
+            {/* Dev Status page route */}
             <Route
-              path="/about"
-              component={About}
+              path="/dev-status"
+              component={DevStatus}
               exact
             />
 
