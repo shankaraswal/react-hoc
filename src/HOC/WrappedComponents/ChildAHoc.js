@@ -53,7 +53,7 @@ class ChildAHoc extends Component {
                       <div className="action-section mb-4">
                         <button
                           onClick={incrementAge}
-                          className="btn btn-light btn-lg px-5 text-info"
+                          className="btn btn-light btn-lg px-5 text-dark"
                           type="button"
                           aria-label={`Increment ChildA's age, currently ${age}`}
                         >
@@ -67,7 +67,7 @@ class ChildAHoc extends Component {
                         <div className="row text-center">
                           <div className="col-md-4">
                             <div className="detail-card bg-white text-dark p-3 rounded mb-2">
-                              <i className="fas fa-baby-carriage fa-2x text-info mb-2"></i>
+                              <i className="fas fa-baby-carriage fa-2x text-primary mb-2"></i>
                               <br />
                               <strong>Type:</strong>
                               <br />
@@ -76,7 +76,7 @@ class ChildAHoc extends Component {
                           </div>
                           <div className="col-md-4">
                             <div className="detail-card bg-white text-dark p-3 rounded mb-2">
-                              <i className="fas fa-calendar-alt fa-2x text-info mb-2"></i>
+                              <i className="fas fa-calendar-alt fa-2x text-primary mb-2"></i>
                               <br />
                               <strong>Age Category:</strong>
                               <br />
@@ -85,7 +85,7 @@ class ChildAHoc extends Component {
                           </div>
                           <div className="col-md-4">
                             <div className="detail-card bg-white text-dark p-3 rounded mb-2">
-                              <i className="fas fa-star fa-2x text-info mb-2"></i>
+                              <i className="fas fa-star fa-2x text-primary mb-2"></i>
                               <br />
                               <strong>Rashi:</strong>
                               <br />

@@ -1,11 +1,25 @@
 /* Import Font Awesome for icons */
 @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css');
 
+/* Custom Color Variables */
+:root {
+  --primary-color: #6c757d;
+  /* Medium Grey */
+  --secondary-color: #495057;
+  /* Dark Grey */
+  --accent-color: #ffc107;
+  /* Amber */
+  --light-grey: #f8f9fa;
+  --dark-grey: #343a40;
+  --white: #ffffff;
+  --muted: #6c757d;
+}
+
 /* Global Styles */
 .App {
   text-align: center;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: #f8f9fa;
+  background: var(--light-grey);
   min-height: 100vh;
 }
 
@@ -18,7 +32,7 @@
 
 /* Navigation Enhancements */
 .nav-link.active {
-  background: #007bff !important;
+  background: var(--primary-color) !important;
   color: white !important;
   border-radius: 6px;
   font-weight: 500;
@@ -29,13 +43,13 @@
   border-radius: 6px;
   margin: 0 5px;
   padding: 10px 15px !important;
-  color: #495057 !important;
+  color: var(--secondary-color) !important;
   font-weight: 400;
 }
 
 .nav-link:hover {
   background-color: #e9ecef;
-  color: #007bff !important;
+  color: var(--primary-color) !important;
 }
 
 /* Avatar Styles */
@@ -49,7 +63,7 @@
 }
 
 .avatar-circle:hover {
-  border-color: #007bff;
+  border-color: var(--primary-color);
 }
 
 /* Card Enhancements */
@@ -66,7 +80,7 @@
 
 .card-header {
   border-bottom: 1px solid #dee2e6;
-  background: #007bff;
+  background: var(--primary-color);
   color: white;
 }
 
@@ -83,36 +97,36 @@
 }
 
 .btn-primary {
-  background: #007bff;
-  border-color: #007bff;
+  background: var(--primary-color);
+  border-color: var(--primary-color);
   color: white;
 }
 
 .btn-primary:hover {
-  background: #0056b3;
-  border-color: #0056b3;
+  background: var(--secondary-color);
+  border-color: var(--secondary-color);
 }
 
 .btn-success {
-  background: #28a745;
-  border-color: #28a745;
-  color: white;
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+  color: var(--dark-grey);
 }
 
 .btn-success:hover {
-  background: #218838;
-  border-color: #218838;
+  background: #e0a800;
+  border-color: #e0a800;
 }
 
 .btn-info {
-  background: #17a2b8;
-  border-color: #17a2b8;
+  background: var(--primary-color);
+  border-color: var(--primary-color);
   color: white;
 }
 
 .btn-info:hover {
-  background: #138496;
-  border-color: #138496;
+  background: var(--secondary-color);
+  border-color: var(--secondary-color);
 }
 
 /* Badge Styles */
@@ -123,16 +137,31 @@
   font-weight: 500;
 }
 
+.badge-primary {
+  background: var(--primary-color);
+  color: white;
+}
+
+.badge-success {
+  background: var(--accent-color);
+  color: var(--dark-grey);
+}
+
+.badge-info {
+  background: var(--primary-color);
+  color: white;
+}
+
 /* Jumbotron Enhancements */
 .jumbotron {
   border-radius: 8px;
-  background: #17a2b8;
+  background: var(--primary-color);
   border: none;
   color: white;
 }
 
 .bg-gradient-info {
-  background: #17a2b8 !important;
+  background: var(--primary-color) !important;
   color: white;
 }
 
@@ -145,7 +174,7 @@
 }
 
 .detail-card:hover {
-  border-color: #007bff;
+  border-color: var(--primary-color);
 }
 
 /* Header Enhancements */
@@ -160,39 +189,52 @@
 
 .brand-icon {
   animation: none;
-  /* Remove spinning animation */
 }
 
 /* Search Input Enhancements */
 .input-group .form-control:focus {
-  border-color: #007bff;
-  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem rgba(108, 117, 125, 0.25);
 }
 
 /* Background Patterns */
 body {
-  background: #f8f9fa;
+  background: var(--light-grey);
 }
 
 /* Text Color Fixes */
 .text-muted {
-  color: #6c757d !important;
+  color: var(--muted) !important;
 }
 
 .text-dark {
-  color: #343a40 !important;
+  color: var(--dark-grey) !important;
 }
 
 .text-primary {
-  color: #007bff !important;
+  color: var(--primary-color) !important;
 }
 
 .text-success {
-  color: #28a745 !important;
+  color: var(--accent-color) !important;
 }
 
 .text-info {
-  color: #17a2b8 !important;
+  color: var(--primary-color) !important;
+}
+
+/* Custom Background Colors */
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.bg-success {
+  background-color: var(--accent-color) !important;
+  color: var(--dark-grey) !important;
+}
+
+.bg-info {
+  background-color: var(--primary-color) !important;
 }
 
 /* Ensure good contrast on dark backgrounds */

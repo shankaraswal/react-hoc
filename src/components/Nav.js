@@ -44,7 +44,7 @@ export default class Nav extends Component {
                 >
                   <i className="fas fa-user-tie mr-2 text-primary"></i>
                   <span className="text-dark">Parent</span>
-                  <small className="d-block text-muted">Adult</small>
+                  <small className="d-block text-white">Adult</small>
                 </NavLink>
               </li>
               <li className="nav-item">
@@ -54,9 +54,9 @@ export default class Nav extends Component {
                   activeClassName="active"
                   aria-label="Navigate to ChildA's page"
                 >
-                  <i className="fas fa-baby mr-2 text-info"></i>
+                  <i className="fas fa-baby mr-2 text-primary"></i>
                   <span className="text-dark">ChildA</span>
-                  <small className="d-block text-muted">Infant</small>
+                  <small className="d-block text-white">Infant</small>
                 </NavLink>
               </li>
               <li className="nav-item">
@@ -68,7 +68,7 @@ export default class Nav extends Component {
                 >
                   <i className="fas fa-child mr-2 text-success"></i>
                   <span className="text-dark">ChildB</span>
-                  <small className="d-block text-muted">Kid</small>
+                  <small className="d-block text-white hover:text-black">Kid</small>
                 </NavLink>
               </li>
             </ul>

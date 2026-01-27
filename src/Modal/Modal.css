@@ -24,7 +24,7 @@
 
 /* Modal Header */
 .modal-header {
-    background: #007bff;
+    background: var(--primary-color, #6c757d);
     padding: 20px 30px;
     display: flex;
     justify-content: space-between;
@@ -67,7 +67,7 @@
 }
 
 .close-modal-btn:hover {
-    color: #ffc107 !important;
+    color: var(--accent-color, #ffc107) !important;
 }
 
 /* Avatar Styles */
@@ -96,11 +96,11 @@
 }
 
 .detail-card:hover {
-    border-color: #007bff;
+    border-color: var(--primary-color, #6c757d);
 }
 
 .detail-card strong {
-    color: #007bff;
+    color: var(--primary-color, #6c757d);
 }
 
 /* Background Overlay */
@@ -133,13 +133,13 @@
 .copyArea {
     margin-top: 3rem;
     padding: 2rem;
-    background: #007bff;
+    background: var(--primary-color, #6c757d);
     border-radius: 8px;
     color: white;
 }
 
 .copyArea h1 {
-    background: #343a40;
+    background: var(--secondary-color, #495057);
     color: #fff;
     padding: 20px;
     border-radius: 6px;
@@ -150,7 +150,7 @@
 
 /* Text Color Fixes for Modal */
 .modal-body .text-primary {
-    color: #007bff !important;
+    color: var(--primary-color, #6c757d) !important;
 }
 
 .modal-body .text-dark {

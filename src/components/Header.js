@@ -1,4 +1,5 @@
 import React, { Component } from "react";
+import { NavLink } from "react-router-dom";
 
 /**
  * Application Header component with branding and navigation toggle
@@ -12,11 +13,11 @@ export class Header extends Component {
           <div className="container">
             <div className="row">
               <div className="col-sm-8 col-md-7 py-4">
-                <h4 className="text-white text-left">
+                <h4 className="text-white">
                   <i className="fas fa-info-circle mr-2"></i>
                   About React Features Demo
                 </h4>
-                <p className="text-light text-left">
+                <p className="text-light">
                   This application showcases Higher-Order Component patterns
                   and modal functionality. Explore advanced React concepts through
                   our family member management interface with shared functionality
@@ -25,50 +26,50 @@ export class Header extends Component {
                 </p>
               </div>
               <div className="col-sm-4 offset-md-1 py-4">
-                <h4 className="text-white text-left">
+                <h4 className="text-white">
                   <i className="fas fa-link mr-2"></i>
                   Quick Links
                 </h4>
                 <ul className="list-unstyled">
                   <li className="mb-2">
-                    <a
-                      href="#twitter"
+                    <NavLink
+                      to="/parent"
                       className="text-light d-flex align-items-center"
-                      aria-label="Follow on Twitter"
+                      aria-label="Go to Parent page"
                     >
-                      <i className="fab fa-twitter mr-2"></i>
-                      Follow on Twitter
-                    </a>
+                      <i className="fas fa-user-tie mr-2"></i>
+                      Parent Profile
+                    </NavLink>
                   </li>
                   <li className="mb-2">
-                    <a
-                      href="#facebook"
+                    <NavLink
+                      to="/childa"
                       className="text-light d-flex align-items-center"
-                      aria-label="Like on Facebook"
+                      aria-label="Go to ChildA page"
                     >
-                      <i className="fab fa-facebook mr-2"></i>
-                      Like on Facebook
-                    </a>
+                      <i className="fas fa-baby mr-2"></i>
+                      ChildA Profile
+                    </NavLink>
                   </li>
                   <li className="mb-2">
-                    <a
-                      href="mailto:contact@example.com"
+                    <NavLink
+                      to="/childb"
                       className="text-light d-flex align-items-center"
-                      aria-label="Send email"
+                      aria-label="Go to ChildB page"
                     >
-                      <i className="fas fa-envelope mr-2"></i>
-                      Email Us
-                    </a>
+                      <i className="fas fa-child mr-2"></i>
+                      ChildB Profile
+                    </NavLink>
                   </li>
                   <li>
-                    <a
-                      href="#github"
+                    <NavLink
+                      to="/"
                       className="text-light d-flex align-items-center"
-                      aria-label="View on GitHub"
+                      aria-label="Go to Home page"
                     >
-                      <i className="fab fa-github mr-2"></i>
-                      View Source
-                    </a>
+                      <i className="fas fa-home mr-2"></i>
+                      Home
+                    </NavLink>
                   </li>
                 </ul>
               </div>
@@ -78,8 +79,8 @@ export class Header extends Component {
 
         <div className="navbar navbar-dark bg-primary">
           <div className="container d-flex justify-content-between">
-            <a
-              href="#home"
+            <NavLink
+              to="/"
               className="navbar-brand d-flex align-items-center"
               aria-label="React Features Demo Home"
             >
@@ -91,7 +92,7 @@ export class Header extends Component {
                 <br />
                 <small className="text-light">HOC Demo</small>
               </div>
-            </a>
+            </NavLink>
 
             <button
               className="navbar-toggler border-0"
