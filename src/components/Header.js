@@ -12,11 +12,11 @@ export class Header extends Component {
           <div className="container">
             <div className="row">
               <div className="col-sm-8 col-md-7 py-4">
-                <h4 className="text-white">
+                <h4 className="text-white text-left">
                   <i className="fas fa-info-circle mr-2"></i>
                   About React Features Demo
                 </h4>
-                <p className="text-muted">
+                <p className="text-light text-left">
                   This application showcases Higher-Order Component patterns
                   and modal functionality. Explore advanced React concepts through
                   our family member management interface with shared functionality
@@ -25,7 +25,7 @@ export class Header extends Component {
                 </p>
               </div>
               <div className="col-sm-4 offset-md-1 py-4">
-                <h4 className="text-white">
+                <h4 className="text-white text-left">
                   <i className="fas fa-link mr-2"></i>
                   Quick Links
                 </h4>
@@ -33,7 +33,7 @@ export class Header extends Component {
                   <li className="mb-2">
                     <a
                       href="#twitter"
-                      className="text-white d-flex align-items-center"
+                      className="text-light d-flex align-items-center"
                       aria-label="Follow on Twitter"
                     >
                       <i className="fab fa-twitter mr-2"></i>
@@ -43,7 +43,7 @@ export class Header extends Component {
                   <li className="mb-2">
                     <a
                       href="#facebook"
-                      className="text-white d-flex align-items-center"
+                      className="text-light d-flex align-items-center"
                       aria-label="Like on Facebook"
                     >
                       <i className="fab fa-facebook mr-2"></i>
@@ -53,7 +53,7 @@ export class Header extends Component {
                   <li className="mb-2">
                     <a
                       href="mailto:contact@example.com"
-                      className="text-white d-flex align-items-center"
+                      className="text-light d-flex align-items-center"
                       aria-label="Send email"
                     >
                       <i className="fas fa-envelope mr-2"></i>
@@ -63,7 +63,7 @@ export class Header extends Component {
                   <li>
                     <a
                       href="#github"
-                      className="text-white d-flex align-items-center"
+                      className="text-light d-flex align-items-center"
                       aria-label="View on GitHub"
                     >
                       <i className="fab fa-github mr-2"></i>
@@ -76,7 +76,7 @@ export class Header extends Component {
           </div>
         </div>
 
-        <div className="navbar navbar-dark bg-primary shadow">
+        <div className="navbar navbar-dark bg-primary">
           <div className="container d-flex justify-content-between">
             <a
               href="#home"
@@ -84,10 +84,10 @@ export class Header extends Component {
               aria-label="React Features Demo Home"
             >
               <div className="brand-icon mr-3">
-                <i className="fab fa-react fa-2x text-info"></i>
+                <i className="fab fa-react fa-2x text-light"></i>
               </div>
               <div>
-                <strong className="h4 mb-0">React Features</strong>
+                <strong className="h4 mb-0 text-white">React Features</strong>
                 <br />
                 <small className="text-light">HOC Demo</small>
               </div>

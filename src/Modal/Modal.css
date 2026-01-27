@@ -1,13 +1,13 @@
 /* Modal Wrapper */
 .modal-wrapper {
     background: white;
-    border: none;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07);
+    border: 1px solid #dee2e6;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
     margin: auto;
     transition: all 0.3s ease-in-out;
     width: 80%;
     max-width: 800px;
-    border-radius: 15px;
+    border-radius: 8px;
     position: absolute;
     left: 50%;
     top: 50%;
@@ -18,24 +18,26 @@
 /* Modal Content */
 .modal-content {
     background: white;
-    border-radius: 15px;
+    border-radius: 8px;
     overflow: hidden;
 }
 
 /* Modal Header */
 .modal-header {
-    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+    background: #007bff;
     padding: 20px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: none;
+    border-bottom: 1px solid #dee2e6;
+    color: white;
 }
 
 .modal-header h2 {
     margin: 0;
     font-weight: 600;
     font-size: 1.5rem;
+    color: white;
 }
 
 /* Modal Body */
@@ -43,13 +45,14 @@
     padding: 30px;
     min-height: 400px;
     background: #f8f9fa;
+    color: #343a40;
 }
 
 /* Modal Footer */
 .modal-footer {
     padding: 20px 30px;
     background: white;
-    border-top: 1px solid #e9ecef;
+    border-top: 1px solid #dee2e6;
 }
 
 /* Close Button */
@@ -65,7 +68,6 @@
 
 .close-modal-btn:hover {
     color: #ffc107 !important;
-    transform: scale(1.1);
 }
 
 /* Avatar Styles */
@@ -74,8 +76,7 @@
     height: 80px;
     border-radius: 50%;
     margin: 0 auto;
-    border: 4px solid white;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 3px solid #dee2e6;
 }
 
 .avatar-circle {
@@ -83,19 +84,23 @@
     height: 80px;
     border-radius: 50%;
     margin: 0 auto;
-    border: 4px solid white;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 3px solid #dee2e6;
 }
 
 /* Detail Cards */
 .detail-card {
-    transition: all 0.3s ease;
-    border: 1px solid #e9ecef;
+    transition: all 0.2s ease;
+    border: 1px solid #dee2e6;
+    background: white;
+    color: #343a40;
 }
 
 .detail-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-color: #007bff;
+}
+
+.detail-card strong {
+    color: #007bff;
 }
 
 /* Background Overlay */
@@ -114,38 +119,46 @@
 .open-modal-btn {
     margin: 20px 0;
     padding: 12px 30px;
-    border-radius: 25px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    transition: all 0.3s ease;
-    border: none;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
 }
 
 .open-modal-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
 }
 
 /* Copy Area Styles */
 .copyArea {
     margin-top: 3rem;
     padding: 2rem;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    border-radius: 15px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    background: #007bff;
+    border-radius: 8px;
+    color: white;
 }
 
 .copyArea h1 {
-    background: linear-gradient(135deg, #333 0%, #555 100%);
+    background: #343a40;
     color: #fff;
     padding: 20px;
-    border-radius: 10px;
+    border-radius: 6px;
     margin-bottom: 20px;
     text-align: center;
     font-weight: 600;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Text Color Fixes for Modal */
+.modal-body .text-primary {
+    color: #007bff !important;
+}
+
+.modal-body .text-dark {
+    color: #343a40 !important;
+}
+
+.modal-body .h5 {
+    color: #343a40 !important;
 }
 
 /* Responsive Design */

@@ -22,18 +22,18 @@ class ChildAHoc extends Component {
         <div className="container mt-4">
           <div className="row justify-content-center">
             <div className="col-md-10">
-              <div className="jumbotron bg-gradient-info text-white shadow-lg">
+              <div className="jumbotron text-white">
                 <div className="container text-center">
                   <div className="row align-items-center">
                     <div className="col-md-3">
                       <div className="profile-avatar mb-3">
                         <div className="avatar-circle bg-white text-info d-inline-flex align-items-center justify-content-center">
-                          <i className="fas fa-baby fa-4x"></i>
+                          <i className="fas fa-baby fa-3x"></i>
                         </div>
                       </div>
                     </div>
                     <div className="col-md-9">
-                      <h1 className="display-4 font-weight-bold">
+                      <h1 className="display-4">
                         <i className="fas fa-heart mr-3"></i>
                         ChildA's World
                       </h1>
@@ -43,8 +43,8 @@ class ChildAHoc extends Component {
                       <hr className="my-4 bg-white" />
 
                       <div className="profile-info mb-4">
-                        <h2 className="h3 mb-3">My name is ChildA</h2>
-                        <h3 className="h4 mb-4">
+                        <h2 className="h3 mb-3 text-white">My name is ChildA</h2>
+                        <h3 className="h4 mb-4 text-white">
                           Current Age:
                           <span className="badge badge-light badge-lg ml-2 text-info">{age}</span>
                         </h3>
@@ -53,7 +53,7 @@ class ChildAHoc extends Component {
                       <div className="action-section mb-4">
                         <button
                           onClick={incrementAge}
-                          className="btn btn-light btn-lg px-5 text-info font-weight-bold"
+                          className="btn btn-light btn-lg px-5 text-info"
                           type="button"
                           aria-label={`Increment ChildA's age, currently ${age}`}
                         >
@@ -66,36 +66,36 @@ class ChildAHoc extends Component {
                       <div className="member-details">
                         <div className="row text-center">
                           <div className="col-md-4">
-                            <div className="detail-card bg-white text-info p-3 rounded shadow-sm mb-2">
-                              <i className="fas fa-baby-carriage fa-2x mb-2"></i>
+                            <div className="detail-card bg-white text-dark p-3 rounded mb-2">
+                              <i className="fas fa-baby-carriage fa-2x text-info mb-2"></i>
                               <br />
                               <strong>Type:</strong>
                               <br />
-                              <span className="text-capitalize font-weight-bold">{details.type}</span>
+                              <span className="text-capitalize">{details.type}</span>
                             </div>
                           </div>
                           <div className="col-md-4">
-                            <div className="detail-card bg-white text-info p-3 rounded shadow-sm mb-2">
-                              <i className="fas fa-calendar-alt fa-2x mb-2"></i>
+                            <div className="detail-card bg-white text-dark p-3 rounded mb-2">
+                              <i className="fas fa-calendar-alt fa-2x text-info mb-2"></i>
                               <br />
                               <strong>Age Category:</strong>
                               <br />
-                              <span className="font-weight-bold">{details.myage}</span>
+                              <span>{details.myage}</span>
                             </div>
                           </div>
                           <div className="col-md-4">
-                            <div className="detail-card bg-white text-info p-3 rounded shadow-sm mb-2">
-                              <i className="fas fa-star fa-2x mb-2"></i>
+                            <div className="detail-card bg-white text-dark p-3 rounded mb-2">
+                              <i className="fas fa-star fa-2x text-info mb-2"></i>
                               <br />
                               <strong>Rashi:</strong>
                               <br />
-                              <span className="text-capitalize font-weight-bold">{details.rashi}</span>
+                              <span className="text-capitalize">{details.rashi}</span>
                             </div>
                           </div>
                         </div>
                       </div>
 
-                      <p className="lead mt-4">
+                      <p className="lead mt-4 text-white">
                         <i className="fas fa-quote-left mr-2"></i>
                         Every day brings new discoveries and endless joy.
                         Watch me grow and learn in this beautiful journey of life!

@@ -31,43 +31,43 @@ export default class Nav extends Component {
 
   render() {
     return (
-      <nav className="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+      <nav className="navbar navbar-expand-lg navbar-light bg-light">
         <div className="container">
           <div className="collapse navbar-collapse" id="navbarNav">
             <ul className="navbar-nav mr-auto">
               <li className="nav-item">
                 <NavLink
                   to="/parent"
-                  className="nav-link font-weight-bold"
+                  className="nav-link"
                   activeClassName="active"
                   aria-label="Navigate to Parent's page"
                 >
                   <i className="fas fa-user-tie mr-2 text-primary"></i>
-                  Parent
+                  <span className="text-dark">Parent</span>
                   <small className="d-block text-muted">Adult</small>
                 </NavLink>
               </li>
               <li className="nav-item">
                 <NavLink
                   to="/childa"
-                  className="nav-link font-weight-bold"
+                  className="nav-link"
                   activeClassName="active"
                   aria-label="Navigate to ChildA's page"
                 >
                   <i className="fas fa-baby mr-2 text-info"></i>
-                  ChildA
+                  <span className="text-dark">ChildA</span>
                   <small className="d-block text-muted">Infant</small>
                 </NavLink>
               </li>
               <li className="nav-item">
                 <NavLink
                   to="/childb"
-                  className="nav-link font-weight-bold"
+                  className="nav-link"
                   activeClassName="active"
                   aria-label="Navigate to ChildB's page"
                 >
                   <i className="fas fa-child mr-2 text-success"></i>
-                  ChildB
+                  <span className="text-dark">ChildB</span>
                   <small className="d-block text-muted">Kid</small>
                 </NavLink>
               </li>
