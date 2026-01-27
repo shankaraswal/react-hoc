@@ -36,32 +36,32 @@ export default class Nav extends Component {
           <ul className="navbar-nav">
             <li className="nav-item">
               <NavLink
-                to="/shan"
+                to="/parent"
                 className="nav-link"
                 activeClassName="active"
-                aria-label="Navigate to Shankar's page"
+                aria-label="Navigate to Parent's page"
               >
-                Shankar (Adult)
+                Parent (Adult)
               </NavLink>
             </li>
             <li className="nav-item">
               <NavLink
-                to="/kuk"
+                to="/childa"
                 className="nav-link"
                 activeClassName="active"
-                aria-label="Navigate to Kuku's page"
+                aria-label="Navigate to ChildA's page"
               >
-                Kuku (Infant)
+                ChildA (Infant)
               </NavLink>
             </li>
             <li className="nav-item">
               <NavLink
-                to="/nik"
+                to="/childb"
                 className="nav-link"
                 activeClassName="active"
-                aria-label="Navigate to Nikku's page"
+                aria-label="Navigate to ChildB's page"
               >
-                Nikku (Kid)
+                ChildB (Kid)
               </NavLink>
             </li>
           </ul>

@@ -1,32 +1,32 @@
 import React, { Component } from 'react';
 import Family from '../HocComponent';
 
-// Member details for Shankar (Adult)
+// Member details for ChildB (Kid)
 const memberDetails = {
-    type: 'adult',
-    myage: '38years',
-    rashi: 'kumbh'
+    type: 'kid',
+    myage: '6years',
+    rashi: 'mashe'
 };
 
 /**
- * Shankar family member component - represents an adult
+ * ChildB family member component - represents a kid
  * Enhanced by the Family HOC with age management and modal functionality
  */
-class ShankarHoc extends Component {
+class ChildBHoc extends Component {
     render() {
         const { mydetail, age, incrementAge } = this.props;
         const details = { ...mydetail };
 
         return (
             <div className="family-member">
-                <h2>My name is Shankar and my age is {age}</h2>
+                <h2>My name is ChildB and my age is {age}</h2>
                 <button
                     onClick={incrementAge}
                     className="btn btn-primary"
                     type="button"
-                    aria-label={`Increment Shankar's age, currently ${age}`}
+                    aria-label={`Increment ChildB's age, currently ${age}`}
                 >
-                    Fire Shankar: {age}
+                    Fire ChildB: {age}
                 </button>
 
                 {/* Member details */}
@@ -41,6 +41,6 @@ class ShankarHoc extends Component {
 }
 
 // Set display name for debugging
-ShankarHoc.displayName = 'ShankarHoc';
+ChildBHoc.displayName = 'ChildBHoc';
 
-export default Family(ShankarHoc, memberDetails);
+export default Family(ChildBHoc, memberDetails);

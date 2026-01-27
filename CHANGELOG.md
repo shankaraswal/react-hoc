@@ -5,6 +5,32 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0] - 2026-01-27
+
+### Changed
+- **BREAKING**: Renamed all family member components and routes for better clarity:
+  - `Shankar` → `Parent` (Adult family member)
+  - `Kuku` → `ChildA` (Infant family member) 
+  - `Nikku` → `ChildB` (Kid family member)
+- **BREAKING**: Updated route paths:
+  - `/shan` → `/parent`
+  - `/kuk` → `/childa`
+  - `/nik` → `/childb`
+- **BREAKING**: Renamed component files:
+  - `ShankarHoc.js` → `ParentHoc.js`
+  - `KukuHoc.js` → `ChildAHoc.js`
+  - `NikkuHoc.js` → `ChildBHoc.js`
+- Updated all component class names, display names, and references
+- Updated navigation labels and ARIA attributes
+- Updated documentation to reflect new naming convention
+- Updated default route redirect to `/parent`
+
+### Technical Changes
+- All variable names, state properties, and component references updated
+- Maintained case sensitivity throughout the codebase
+- Updated JSDoc comments with new component names
+- Updated all user-facing text and labels
+
 ## [0.2.0] - 2026-01-27
 
 ### Added

@@ -4,7 +4,7 @@ A React application demonstrating Higher-Order Components (HOC) patterns, modal 
 
 ## Project Overview
 
-This application demonstrates React HOC patterns by creating wrapped components that share common functionality while maintaining individual characteristics. Each family member (Shankar, Kuku, Nikku) has unique properties but shares the same interaction patterns through the HOC wrapper.
+This application demonstrates React HOC patterns by creating wrapped components that share common functionality while maintaining individual characteristics. Each family member (Parent, ChildA, ChildB) has unique properties but shares the same interaction patterns through the HOC wrapper.
 
 ## Project Architecture
 
@@ -19,9 +19,9 @@ src/
 ├── HOC/                # Higher-Order Components
 │   ├── HocComponent.js # Main HOC wrapper (Family)
 │   └── WrappedComponents/
-│       ├── ShankarHoc.js # Adult family member
-│       ├── KukuHoc.js    # Infant family member
-│       └── NikkuHoc.js   # Kid family member
+│       ├── ParentHoc.js  # Adult family member
+│       ├── ChildAHoc.js  # Infant family member
+│       └── ChildBHoc.js  # Kid family member
 ├── Modal/              # Modal component and styles
 │   ├── Modal.js        # Reusable modal component
 │   └── Modal.css       # Modal styling
@@ -38,9 +38,9 @@ App Component
 │   ├── Header Component
 │   ├── Nav Component
 │   └── Route Components
-│       ├── /shan → ShankarHoc (wrapped by Family HOC)
-│       ├── /kuk → KukuHoc (wrapped by Family HOC)
-│       └── /nik → NikkuHoc (wrapped by Family HOC)
+│       ├── /parent → ParentHoc (wrapped by Family HOC)
+│       ├── /childa → ChildAHoc (wrapped by Family HOC)
+│       └── /childb → ChildBHoc (wrapped by Family HOC)
 └── Copy Component
 
 Family HOC Structure:
@@ -50,9 +50,9 @@ Family HOC Structure:
 │ ├── Modal Controls                  │
 │ ├── Age Increment Logic             │
 │ └── Wraps Individual Components     │
-│     ├── ShankarHoc (Adult)          │
-│     ├── KukuHoc (Infant)            │
-│     └── NikkuHoc (Kid)              │
+│     ├── ParentHoc (Adult)           │
+│     ├── ChildAHoc (Infant)          │
+│     └── ChildBHoc (Kid)             │
 └─────────────────────────────────────┘
 ```
 
@@ -122,7 +122,7 @@ If you aren't satisfied with the build tool and configuration choices, you can `
 
 ## Usage
 
-1. **Navigation**: Use the navigation bar to switch between different family members (Shan, Kuku, Nikku)
+1. **Navigation**: Use the navigation bar to switch between different family members (Parent, ChildA, ChildB)
 2. **Age Increment**: Click the "Fire" button to increment each family member's age
 3. **Modal Interaction**: Click "Open Modal" to view detailed information in a modal dialog
 4. **Responsive Design**: The application adapts to different screen sizes

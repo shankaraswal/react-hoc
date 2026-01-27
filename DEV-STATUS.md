@@ -52,9 +52,9 @@ React Features Demo is a learning-focused application that demonstrates advanced
 - ✅ **Utility Components**: Copy component for array generation
 
 ### Routing
-- ✅ `/shan` - Adult family member (Shankar)
-- ✅ `/kuk` - Infant family member (Kuku)  
-- ✅ `/nik` - Kid family member (Nikku)
+- ✅ `/parent` - Adult family member (Parent)
+- ✅ `/childa` - Infant family member (ChildA)  
+- ✅ `/childb` - Kid family member (ChildB)
 
 ## Features
 

@@ -1,7 +1,7 @@
 import React, { Component } from "react";
 import Family from "../HocComponent";
 
-// Member details for Kuku (Infant)
+// Member details for ChildA (Infant)
 const memberDetails = {
   type: "infant",
   myage: "2months",
@@ -9,10 +9,10 @@ const memberDetails = {
 };
 
 /**
- * Kuku family member component - represents an infant
+ * ChildA family member component - represents an infant
  * Enhanced by the Family HOC with age management and modal functionality
  */
-class KukuHoc extends Component {
+class ChildAHoc extends Component {
   render() {
     const { mydetail, age, incrementAge } = this.props;
     const details = { ...mydetail };
@@ -22,15 +22,15 @@ class KukuHoc extends Component {
         <section className="jumbotron text-center">
           <div className="container">
             <h1 className="jumbotron-heading">Album Example</h1>
-            <h2>My name is Kuku and my age is {age}</h2>
+            <h2>My name is ChildA and my age is {age}</h2>
 
             <button
               onClick={incrementAge}
               className="btn btn-primary my-2"
               type="button"
-              aria-label={`Increment Kuku's age, currently ${age}`}
+              aria-label={`Increment ChildA's age, currently ${age}`}
             >
-              Fire Kuku: {age}
+              Fire ChildA: {age}
             </button>
 
             {/* Member details */}
@@ -53,6 +53,6 @@ class KukuHoc extends Component {
 }
 
 // Set display name for debugging
-KukuHoc.displayName = 'KukuHoc';
+ChildAHoc.displayName = 'ChildAHoc';
 
-export default Family(KukuHoc, memberDetails);
+export default Family(ChildAHoc, memberDetails);

@@ -2,9 +2,9 @@ import React from "react";
 import "./App.css";
 
 // HOC wrapped components
-import ShankarHoc from "./HOC/WrappedComponents/ShankarHoc";
-import KukuHoc from "./HOC/WrappedComponents/KukuHoc";
-import NikkuHoc from "./HOC/WrappedComponents/NikkuHoc";
+import ParentHoc from "./HOC/WrappedComponents/ParentHoc";
+import ChildAHoc from "./HOC/WrappedComponents/ChildAHoc";
+import ChildBHoc from "./HOC/WrappedComponents/ChildBHoc";
 
 // Router components
 import {
@@ -35,24 +35,24 @@ function App() {
           <Switch>
             {/* Family member routes */}
             <Route
-              path="/shan"
-              component={ShankarHoc}
+              path="/parent"
+              component={ParentHoc}
               exact
             />
             <Route
-              path="/kuk"
-              component={KukuHoc}
+              path="/childa"
+              component={ChildAHoc}
               exact
             />
             <Route
-              path="/nik"
-              component={NikkuHoc}
+              path="/childb"
+              component={ChildBHoc}
               exact
             />
 
-            {/* Default redirect to Shankar */}
+            {/* Default redirect to Parent */}
             <Route exact path="/">
-              <Redirect to="/shan" />
+              <Redirect to="/parent" />
             </Route>
 
             {/* 404 fallback */}
