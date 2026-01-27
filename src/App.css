@@ -1,26 +1,422 @@
+/* Import Font Awesome for icons */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css');
+
+/* Custom Color Variables */
+:root {
+  --primary-color: #6c757d;
+  /* Medium Grey */
+  --secondary-color: #495057;
+  /* Dark Grey */
+  --accent-color: #ffc107;
+  /* Amber */
+  --light-grey: #f8f9fa;
+  --dark-grey: #f8f9fa;
+  /* Changed to light grey */
+  --white: #ffffff;
+  --muted: #6c757d;
+}
+
+/* Global Styles */
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-}
-
-.App-header {
-  background-color: #282c34;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--light-grey);
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+/* Container Styles */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.nav-link {
+  background: #e0a800 !important;
+}
+
+/* Navigation Enhancements */
+.nav-link.active {
+  background: #ffc107 !important;
+  color: white !important;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.nav-link {
+  transition: all 0.2s ease;
+  border-radius: 6px;
+  margin: 0 5px;
+  padding: 10px 15px !important;
+  color: var(--secondary-color) !important;
+  font-weight: 400;
+}
+
+.nav-link:hover {
+  background-color: #e9ecef;
+  color: var(--primary-color) !important;
+}
+
+/* Avatar Styles */
+.avatar-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 0 auto;
+  border: 3px solid #dee2e6;
+  transition: all 0.2s ease;
+}
+
+.avatar-circle:hover {
+  border-color: var(--primary-color);
+}
+
+/* Card Enhancements */
+.card {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+  border-bottom: 1px solid #dee2e6;
+  background: var(--primary-color);
   color: white;
 }
 
-.App-link {
-  color: #09d3ac;
+/* Button Enhancements */
+.btn {
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
 }
 
+.btn:hover {
+  transform: translateY(-1px);
+}
 
-.container{max-width: 1024px; margin:  0 auto}
-ul, ul li{margin: 0; padding: 0; list-style-type: none;}
+.btn-primary {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+.btn-success {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+  color: var(--dark-grey);
+}
+
+.btn-success:hover {
+  background: #e0a800;
+  border-color: #e0a800;
+}
+
+.btn-info {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: white;
+}
+
+.btn-info:hover {
+  background: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+/* Badge Styles */
+.badge-lg {
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.badge-primary {
+  background: var(--primary-color);
+  color: white;
+}
+
+.badge-success {
+  background: var(--accent-color);
+  color: var(--dark-grey);
+}
+
+.badge-info {
+  background: var(--primary-color);
+  color: white;
+}
+
+/* Jumbotron Enhancements */
+.jumbotron {
+  border-radius: 8px;
+  background: var(--primary-color);
+  border: none;
+  color: white;
+}
+
+.bg-gradient-info {
+  background: var(--primary-color) !important;
+  color: white;
+}
+
+/* Detail Card Styles */
+.detail-card {
+  transition: all 0.2s ease;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  background: white;
+}
+
+.detail-card:hover {
+  border-color: var(--primary-color);
+}
+
+/* Header Enhancements */
+.navbar-brand {
+  transition: all 0.2s ease;
+  color: white !important;
+}
+
+.navbar-brand:hover {
+  color: #f8f9fa !important;
+}
+
+.brand-icon {
+  animation: none;
+}
+
+/* Search Input Enhancements */
+.input-group .form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem rgba(108, 117, 125, 0.25);
+}
+
+/* Background Patterns */
+body {
+  background: var(--light-grey);
+}
+
+/* Text Color Fixes */
+.text-muted {
+  color: #000000 !important;
+}
+
+.text-dark {
+  color: #000000 !important;
+}
+
+.text-primary {
+  color: #000000 !important;
+}
+
+.text-success {
+  color: #000000 !important;
+}
+
+.text-info {
+  color: #000000 !important;
+}
+
+/* Default text color for all elements */
+body,
+p,
+span,
+div,
+li,
+td,
+th,
+label,
+small {
+  color: #000000 !important;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #000000 !important;
+}
+
+/* Lead text */
+.lead {
+  color: #000000 !important;
+}
+
+/* List items */
+ul li,
+ol li {
+  color: #000000 !important;
+}
+
+/* Card text */
+.card-body,
+.card-text {
+  color: #000000 !important;
+}
+
+/* Navigation links - keep original colors */
+.nav-link {
+  color: var(--secondary-color) !important;
+}
+
+.nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+.nav-link.active {
+  color: white !important;
+}
+
+/* Ensure good contrast on dark backgrounds */
+.bg-dark,
+.bg-dark *,
+.bg-primary,
+.bg-primary *,
+.bg-success,
+.bg-success *,
+.navbar-dark,
+.navbar-dark *,
+.card-header,
+.card-header * {
+  color: #ffffff !important;
+}
+
+.bg-dark .text-muted,
+.bg-primary .text-muted,
+.bg-success .text-muted,
+.navbar-dark .text-muted {
+  color: #f8f9fa !important;
+}
+
+.bg-dark .text-light,
+.bg-primary .text-light,
+.bg-success .text-light,
+.navbar-dark .text-light {
+  color: #f8f9fa !important;
+}
+
+/* Footer links */
+footer a {
+  color: #f8f9fa !important;
+}
+
+footer a:hover {
+  color: #ffffff !important;
+}
+
+/* Custom Background Colors */
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.bg-success {
+  background-color: var(--accent-color) !important;
+  color: var(--dark-grey) !important;
+}
+
+.bg-info {
+  background-color: var(--primary-color) !important;
+}
+
+/* Ensure good contrast on dark backgrounds */
+.bg-dark .text-muted {
+  color: #adb5bd !important;
+}
+
+.bg-primary .text-light,
+.bg-info .text-light,
+.bg-success .text-light {
+  color: #f8f9fa !important;
+}
+
+/* Font Weight Adjustments */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 500;
+}
+
+.font-weight-bold {
+  font-weight: 500 !important;
+}
+
+.card-title {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive Enhancements */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 10px;
+  }
+
+  .card-body {
+    padding: 20px;
+  }
+
+  .nav-link {
+    margin: 2px 0;
+    text-align: center;
+  }
+
+  .avatar-circle {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* Animation Classes */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Reset Styles */
+ul,
+ul li {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+/* Accessibility Improvements */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
